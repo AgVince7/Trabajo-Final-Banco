@@ -1,0 +1,56 @@
+C:\Users\thiag\Documents\PROGRAMACION\_SEGUNDO CUATRIMESTRE\PROGRAMACION 2\TP-Final-Banco\TP-Final-Banco\bin\Debug\TP-Final-Banco.exe.config
+C:\Users\thiag\Documents\PROGRAMACION\_SEGUNDO CUATRIMESTRE\PROGRAMACION 2\TP-Final-Banco\TP-Final-Banco\bin\Debug\TP-Final-Banco.exe
+C:\Users\thiag\Documents\PROGRAMACION\_SEGUNDO CUATRIMESTRE\PROGRAMACION 2\TP-Final-Banco\TP-Final-Banco\bin\Debug\TP-Final-Banco.pdb
+C:\Users\thiag\Documents\PROGRAMACION\_SEGUNDO CUATRIMESTRE\PROGRAMACION 2\TP-Final-Banco\TP-Final-Banco\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\thiag\Documents\PROGRAMACION\_SEGUNDO CUATRIMESTRE\PROGRAMACION 2\TP-Final-Banco\TP-Final-Banco\bin\Debug\System.Buffers.dll
+C:\Users\thiag\Documents\PROGRAMACION\_SEGUNDO CUATRIMESTRE\PROGRAMACION 2\TP-Final-Banco\TP-Final-Banco\bin\Debug\System.IO.Pipelines.dll
+C:\Users\thiag\Documents\PROGRAMACION\_SEGUNDO CUATRIMESTRE\PROGRAMACION 2\TP-Final-Banco\TP-Final-Banco\bin\Debug\System.Memory.dll
+C:\Users\thiag\Documents\PROGRAMACION\_SEGUNDO CUATRIMESTRE\PROGRAMACION 2\TP-Final-Banco\TP-Final-Banco\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\thiag\Documents\PROGRAMACION\_SEGUNDO CUATRIMESTRE\PROGRAMACION 2\TP-Final-Banco\TP-Final-Banco\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\thiag\Documents\PROGRAMACION\_SEGUNDO CUATRIMESTRE\PROGRAMACION 2\TP-Final-Banco\TP-Final-Banco\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\thiag\Documents\PROGRAMACION\_SEGUNDO CUATRIMESTRE\PROGRAMACION 2\TP-Final-Banco\TP-Final-Banco\bin\Debug\System.Text.Json.dll
+C:\Users\thiag\Documents\PROGRAMACION\_SEGUNDO CUATRIMESTRE\PROGRAMACION 2\TP-Final-Banco\TP-Final-Banco\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\thiag\Documents\PROGRAMACION\_SEGUNDO CUATRIMESTRE\PROGRAMACION 2\TP-Final-Banco\TP-Final-Banco\bin\Debug\System.ValueTuple.dll
+C:\Users\thiag\Documents\PROGRAMACION\_SEGUNDO CUATRIMESTRE\PROGRAMACION 2\TP-Final-Banco\TP-Final-Banco\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\thiag\Documents\PROGRAMACION\_SEGUNDO CUATRIMESTRE\PROGRAMACION 2\TP-Final-Banco\TP-Final-Banco\bin\Debug\System.Buffers.xml
+C:\Users\thiag\Documents\PROGRAMACION\_SEGUNDO CUATRIMESTRE\PROGRAMACION 2\TP-Final-Banco\TP-Final-Banco\bin\Debug\System.IO.Pipelines.xml
+C:\Users\thiag\Documents\PROGRAMACION\_SEGUNDO CUATRIMESTRE\PROGRAMACION 2\TP-Final-Banco\TP-Final-Banco\bin\Debug\System.Memory.xml
+C:\Users\thiag\Documents\PROGRAMACION\_SEGUNDO CUATRIMESTRE\PROGRAMACION 2\TP-Final-Banco\TP-Final-Banco\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\thiag\Documents\PROGRAMACION\_SEGUNDO CUATRIMESTRE\PROGRAMACION 2\TP-Final-Banco\TP-Final-Banco\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\thiag\Documents\PROGRAMACION\_SEGUNDO CUATRIMESTRE\PROGRAMACION 2\TP-Final-Banco\TP-Final-Banco\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\thiag\Documents\PROGRAMACION\_SEGUNDO CUATRIMESTRE\PROGRAMACION 2\TP-Final-Banco\TP-Final-Banco\bin\Debug\System.Text.Json.xml
+C:\Users\thiag\Documents\PROGRAMACION\_SEGUNDO CUATRIMESTRE\PROGRAMACION 2\TP-Final-Banco\TP-Final-Banco\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\thiag\Documents\PROGRAMACION\_SEGUNDO CUATRIMESTRE\PROGRAMACION 2\TP-Final-Banco\TP-Final-Banco\bin\Debug\System.ValueTuple.xml
+C:\Users\thiag\Documents\PROGRAMACION\_SEGUNDO CUATRIMESTRE\PROGRAMACION 2\TP-Final-Banco\TP-Final-Banco\obj\Debug\TP-Final-Banco.csproj.AssemblyReference.cache
+C:\Users\thiag\Documents\PROGRAMACION\_SEGUNDO CUATRIMESTRE\PROGRAMACION 2\TP-Final-Banco\TP-Final-Banco\obj\Debug\TP-Final-Banco.csproj.CoreCompileInputs.cache
+C:\Users\thiag\Documents\PROGRAMACION\_SEGUNDO CUATRIMESTRE\PROGRAMACION 2\TP-Final-Banco\TP-Final-Banco\obj\Debug\TP-Final.49503794.Up2Date
+C:\Users\thiag\Documents\PROGRAMACION\_SEGUNDO CUATRIMESTRE\PROGRAMACION 2\TP-Final-Banco\TP-Final-Banco\obj\Debug\TP-Final-Banco.exe
+C:\Users\thiag\Documents\PROGRAMACION\_SEGUNDO CUATRIMESTRE\PROGRAMACION 2\TP-Final-Banco\TP-Final-Banco\obj\Debug\TP-Final-Banco.pdb
+C:\Users\Agustin\Desktop\TP-Final-Banco\TP-Final-Banco\bin\Debug\TP-Final-Banco.exe.config
+C:\Users\Agustin\Desktop\TP-Final-Banco\TP-Final-Banco\bin\Debug\TP-Final-Banco.exe
+C:\Users\Agustin\Desktop\TP-Final-Banco\TP-Final-Banco\bin\Debug\TP-Final-Banco.pdb
+C:\Users\Agustin\Desktop\TP-Final-Banco\TP-Final-Banco\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Agustin\Desktop\TP-Final-Banco\TP-Final-Banco\bin\Debug\System.Buffers.dll
+C:\Users\Agustin\Desktop\TP-Final-Banco\TP-Final-Banco\bin\Debug\System.IO.Pipelines.dll
+C:\Users\Agustin\Desktop\TP-Final-Banco\TP-Final-Banco\bin\Debug\System.Memory.dll
+C:\Users\Agustin\Desktop\TP-Final-Banco\TP-Final-Banco\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\Agustin\Desktop\TP-Final-Banco\TP-Final-Banco\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Agustin\Desktop\TP-Final-Banco\TP-Final-Banco\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\Agustin\Desktop\TP-Final-Banco\TP-Final-Banco\bin\Debug\System.Text.Json.dll
+C:\Users\Agustin\Desktop\TP-Final-Banco\TP-Final-Banco\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Agustin\Desktop\TP-Final-Banco\TP-Final-Banco\bin\Debug\System.ValueTuple.dll
+C:\Users\Agustin\Desktop\TP-Final-Banco\TP-Final-Banco\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\Agustin\Desktop\TP-Final-Banco\TP-Final-Banco\bin\Debug\System.Buffers.xml
+C:\Users\Agustin\Desktop\TP-Final-Banco\TP-Final-Banco\bin\Debug\System.IO.Pipelines.xml
+C:\Users\Agustin\Desktop\TP-Final-Banco\TP-Final-Banco\bin\Debug\System.Memory.xml
+C:\Users\Agustin\Desktop\TP-Final-Banco\TP-Final-Banco\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\Agustin\Desktop\TP-Final-Banco\TP-Final-Banco\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Agustin\Desktop\TP-Final-Banco\TP-Final-Banco\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\Agustin\Desktop\TP-Final-Banco\TP-Final-Banco\bin\Debug\System.Text.Json.xml
+C:\Users\Agustin\Desktop\TP-Final-Banco\TP-Final-Banco\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Agustin\Desktop\TP-Final-Banco\TP-Final-Banco\bin\Debug\System.ValueTuple.xml
+C:\Users\Agustin\Desktop\TP-Final-Banco\TP-Final-Banco\obj\Debug\TP-Final-Banco.csproj.AssemblyReference.cache
+C:\Users\Agustin\Desktop\TP-Final-Banco\TP-Final-Banco\obj\Debug\TP-Final-Banco.csproj.CoreCompileInputs.cache
+C:\Users\Agustin\Desktop\TP-Final-Banco\TP-Final-Banco\obj\Debug\TP-Final.49503794.Up2Date
+C:\Users\Agustin\Desktop\TP-Final-Banco\TP-Final-Banco\obj\Debug\TP-Final-Banco.exe
+C:\Users\Agustin\Desktop\TP-Final-Banco\TP-Final-Banco\obj\Debug\TP-Final-Banco.pdb

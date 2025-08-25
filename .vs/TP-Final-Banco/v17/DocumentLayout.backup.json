@@ -1,0 +1,154 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Agustin\\Desktop\\Programaci\u00F2n\\Programacion 2\\Trabajo fianal Programacion 2\\TP-Final-Banco\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D28E26E9-F43F-4D13-9745-ECAA1EDD7101}|TP-Final-Banco\\TP-Final-Banco.csproj|C:\\Users\\Agustin\\Desktop\\Programaci\u00F2n\\Programacion 2\\Trabajo fianal Programacion 2\\TP-Final-Banco\\tp-final-banco\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D28E26E9-F43F-4D13-9745-ECAA1EDD7101}|TP-Final-Banco\\TP-Final-Banco.csproj|solutionrelative:tp-final-banco\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D28E26E9-F43F-4D13-9745-ECAA1EDD7101}|TP-Final-Banco\\TP-Final-Banco.csproj|C:\\Users\\Agustin\\Desktop\\Programaci\u00F2n\\Programacion 2\\Trabajo fianal Programacion 2\\TP-Final-Banco\\tp-final-banco\\ipersona.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D28E26E9-F43F-4D13-9745-ECAA1EDD7101}|TP-Final-Banco\\TP-Final-Banco.csproj|solutionrelative:tp-final-banco\\ipersona.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D28E26E9-F43F-4D13-9745-ECAA1EDD7101}|TP-Final-Banco\\TP-Final-Banco.csproj|C:\\Users\\Agustin\\Desktop\\Programaci\u00F2n\\Programacion 2\\Trabajo fianal Programacion 2\\TP-Final-Banco\\tp-final-banco\\validaciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D28E26E9-F43F-4D13-9745-ECAA1EDD7101}|TP-Final-Banco\\TP-Final-Banco.csproj|solutionrelative:tp-final-banco\\validaciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D28E26E9-F43F-4D13-9745-ECAA1EDD7101}|TP-Final-Banco\\TP-Final-Banco.csproj|C:\\Users\\Agustin\\Desktop\\Programaci\u00F2n\\Programacion 2\\Trabajo fianal Programacion 2\\TP-Final-Banco\\tp-final-banco\\banco.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D28E26E9-F43F-4D13-9745-ECAA1EDD7101}|TP-Final-Banco\\TP-Final-Banco.csproj|solutionrelative:tp-final-banco\\banco.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D28E26E9-F43F-4D13-9745-ECAA1EDD7101}|TP-Final-Banco\\TP-Final-Banco.csproj|C:\\Users\\Agustin\\Desktop\\Programaci\u00F2n\\Programacion 2\\Trabajo fianal Programacion 2\\TP-Final-Banco\\tp-final-banco\\cajaahorrodolares.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D28E26E9-F43F-4D13-9745-ECAA1EDD7101}|TP-Final-Banco\\TP-Final-Banco.csproj|solutionrelative:tp-final-banco\\cajaahorrodolares.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D28E26E9-F43F-4D13-9745-ECAA1EDD7101}|TP-Final-Banco\\TP-Final-Banco.csproj|c:\\users\\agustin\\desktop\\programaci\u00F2n\\programacion 2\\trabajo fianal programacion 2\\tp-final-banco\\tp-final-banco\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D28E26E9-F43F-4D13-9745-ECAA1EDD7101}|TP-Final-Banco\\TP-Final-Banco.csproj|solutionrelative:tp-final-banco\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D28E26E9-F43F-4D13-9745-ECAA1EDD7101}|TP-Final-Banco\\TP-Final-Banco.csproj|C:\\Users\\Agustin\\Desktop\\Programaci\u00F2n\\Programacion 2\\Trabajo fianal Programacion 2\\TP-Final-Banco\\tp-final-banco\\empleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D28E26E9-F43F-4D13-9745-ECAA1EDD7101}|TP-Final-Banco\\TP-Final-Banco.csproj|solutionrelative:tp-final-banco\\empleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D28E26E9-F43F-4D13-9745-ECAA1EDD7101}|TP-Final-Banco\\TP-Final-Banco.csproj|C:\\Users\\Agustin\\Desktop\\Programaci\u00F2n\\Programacion 2\\Trabajo fianal Programacion 2\\TP-Final-Banco\\tp-final-banco\\persona.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D28E26E9-F43F-4D13-9745-ECAA1EDD7101}|TP-Final-Banco\\TP-Final-Banco.csproj|solutionrelative:tp-final-banco\\persona.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 300,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CajaAhorroDolares.cs",
+              "DocumentMoniker": "C:\\Users\\Agustin\\Desktop\\Programaci\u00F2n\\Programacion 2\\Trabajo fianal Programacion 2\\TP-Final-Banco\\TP-Final-Banco\\CajaAhorroDolares.cs",
+              "RelativeDocumentMoniker": "TP-Final-Banco\\CajaAhorroDolares.cs",
+              "ToolTip": "C:\\Users\\Agustin\\Desktop\\Programaci\u00F2n\\Programacion 2\\Trabajo fianal Programacion 2\\TP-Final-Banco\\TP-Final-Banco\\CajaAhorroDolares.cs",
+              "RelativeToolTip": "TP-Final-Banco\\CajaAhorroDolares.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAjwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T17:25:14.456Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Banco.cs",
+              "DocumentMoniker": "C:\\Users\\Agustin\\Desktop\\Programaci\u00F2n\\Programacion 2\\Trabajo fianal Programacion 2\\TP-Final-Banco\\TP-Final-Banco\\Banco.cs",
+              "RelativeDocumentMoniker": "TP-Final-Banco\\Banco.cs",
+              "ToolTip": "C:\\Users\\Agustin\\Desktop\\Programaci\u00F2n\\Programacion 2\\Trabajo fianal Programacion 2\\TP-Final-Banco\\TP-Final-Banco\\Banco.cs",
+              "RelativeToolTip": "TP-Final-Banco\\Banco.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAIAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T17:25:03.596Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Validaciones.cs",
+              "DocumentMoniker": "C:\\Users\\Agustin\\Desktop\\Programaci\u00F2n\\Programacion 2\\Trabajo fianal Programacion 2\\TP-Final-Banco\\TP-Final-Banco\\Validaciones.cs",
+              "RelativeDocumentMoniker": "TP-Final-Banco\\Validaciones.cs",
+              "ToolTip": "C:\\Users\\Agustin\\Desktop\\Programaci\u00F2n\\Programacion 2\\Trabajo fianal Programacion 2\\TP-Final-Banco\\TP-Final-Banco\\Validaciones.cs",
+              "RelativeToolTip": "TP-Final-Banco\\Validaciones.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T17:22:00.942Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IPersona.cs",
+              "DocumentMoniker": "C:\\Users\\Agustin\\Desktop\\Programaci\u00F2n\\Programacion 2\\Trabajo fianal Programacion 2\\TP-Final-Banco\\TP-Final-Banco\\IPersona.cs",
+              "RelativeDocumentMoniker": "TP-Final-Banco\\IPersona.cs",
+              "ToolTip": "C:\\Users\\Agustin\\Desktop\\Programaci\u00F2n\\Programacion 2\\Trabajo fianal Programacion 2\\TP-Final-Banco\\TP-Final-Banco\\IPersona.cs",
+              "RelativeToolTip": "TP-Final-Banco\\IPersona.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T17:13:04.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Persona.cs",
+              "DocumentMoniker": "C:\\Users\\Agustin\\Desktop\\Programaci\u00F2n\\Programacion 2\\Trabajo fianal Programacion 2\\TP-Final-Banco\\TP-Final-Banco\\Persona.cs",
+              "RelativeDocumentMoniker": "TP-Final-Banco\\Persona.cs",
+              "ToolTip": "C:\\Users\\Agustin\\Desktop\\Programaci\u00F2n\\Programacion 2\\Trabajo fianal Programacion 2\\TP-Final-Banco\\TP-Final-Banco\\Persona.cs",
+              "RelativeToolTip": "TP-Final-Banco\\Persona.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAmwGgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T17:12:05.309Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Empleado.cs",
+              "DocumentMoniker": "C:\\Users\\Agustin\\Desktop\\Programaci\u00F2n\\Programacion 2\\Trabajo fianal Programacion 2\\TP-Final-Banco\\TP-Final-Banco\\Empleado.cs",
+              "RelativeDocumentMoniker": "TP-Final-Banco\\Empleado.cs",
+              "ToolTip": "C:\\Users\\Agustin\\Desktop\\Programaci\u00F2n\\Programacion 2\\Trabajo fianal Programacion 2\\TP-Final-Banco\\TP-Final-Banco\\Empleado.cs",
+              "RelativeToolTip": "TP-Final-Banco\\Empleado.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-12T02:05:47.355Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\Users\\Agustin\\Desktop\\Programaci\u00F2n\\Programacion 2\\Trabajo fianal Programacion 2\\TP-Final-Banco\\TP-Final-Banco\\Cliente.cs",
+              "RelativeDocumentMoniker": "TP-Final-Banco\\Cliente.cs",
+              "ToolTip": "C:\\Users\\Agustin\\Desktop\\Programaci\u00F2n\\Programacion 2\\Trabajo fianal Programacion 2\\TP-Final-Banco\\TP-Final-Banco\\Cliente.cs",
+              "RelativeToolTip": "TP-Final-Banco\\Cliente.cs",
+              "ViewState": "AgIAAHYAAAAAAAAAAAAhwIUAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-12T02:06:37.689Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Agustin\\Desktop\\Programaci\u00F2n\\Programacion 2\\Trabajo fianal Programacion 2\\TP-Final-Banco\\TP-Final-Banco\\Program.cs",
+              "RelativeDocumentMoniker": "TP-Final-Banco\\Program.cs",
+              "ToolTip": "C:\\Users\\Agustin\\Desktop\\Programaci\u00F2n\\Programacion 2\\Trabajo fianal Programacion 2\\TP-Final-Banco\\TP-Final-Banco\\Program.cs",
+              "RelativeToolTip": "TP-Final-Banco\\Program.cs",
+              "ViewState": "AgIAAI8AAAAAAAAAAAASwKQAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-06T02:01:14.174Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
